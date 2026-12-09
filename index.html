@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Elyas Abdullah Alghamdi - 2336000 - CPIT-405 Lab 6 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPIT-405 Lab 6</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Lab 6</h1>
+  <h2>Like or dislike</h2>
+
+  <div class="votes">
+    <button id="like-btn" class="vote-btn">&#128077;<span id="like-count">100</span></button>
+    <button id="dislike-btn" class="vote-btn">&#128078;<span id="dislike-count">20</span></button>
+  </div>
+
+  <h3>Comments</h3>
+  <div class="comment-box">
+    <textarea id="comment-input" placeholder="Write a comment..."></textarea>
+    <div class="actions">
+      <button id="submit-btn" class="action-btn">Submit</button>
+      <button id="reset-btn" class="action-btn">Clear</button>
+    </div>
+    <p id="message"></p>
+    <ul id="comments"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+/* Elyas Abdullah Alghamdi - 2336000 - CPIT-405 Lab 6 */
+body {
+  font-family: "Times New Roman", serif;
+  text-align: center;
+  color: #333;
+  margin: 0 auto;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.votes {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 20px 0 30px;
+}
+
+.vote-btn {
+  font-family: Arial, sans-serif;
+  font-size: 40px;
+  padding: 6px 30px;
+  background: #e9e9ed;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.vote-btn:hover { transform: scale(1.05); }
+.vote-btn:disabled { cursor: not-allowed; opacity: 0.6; }
+.vote-btn.chosen { outline: 3px solid #4a90d9; opacity: 1; }
+
+.vote-btn.pop { animation: pop 0.3s; }
+@keyframes pop {
+  50% { transform: scale(1.2); }
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  height: 140px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 16px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.action-btn {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  padding: 12px 24px;
+  background: #555;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.action-btn:hover { background: #333; }
+.action-btn:disabled { background: #aaa; cursor: not-allowed; }
+
+#message { color: #2a7a2a; min-height: 1.2em; }
+
+#comments {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+#comments li {
+  background: #f4f4f4;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 500px) {
+  .vote-btn { font-size: 28px; padding: 6px 18px; }
+}
